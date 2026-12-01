@@ -1,7 +1,7 @@
 {
   "audience": "public",
-  "lastUpdated": "2026-11-14",
-  "privacy": "Public itinerary includes flight departure and arrival times. Flight numbers, hotel names and addresses, booking references, passenger details and private notes stay in the private itinerary.",
+  "lastUpdated": "2026-11-30",
+  "privacy": "Public itinerary includes generic plans and international flight times. Flight identifiers, airline names, lodging identities, addresses, booking references and individual traveler arrival details stay private.",
   "days": [
     {
       "n": 13,
@@ -35,7 +35,8 @@
           "status": "Booked",
           "refs": []
         }
-      ]
+      ],
+      "status": "Booked"
     },
     {
       "n": 14,
@@ -66,27 +67,28 @@
           "time": "Time TBD",
           "title": "Tokyo check-in",
           "location": "Tokyo · Property TBD",
-          "description": "Start of the tentative four-night stay, February 14–17. Accommodation is not booked.",
+          "description": "Tokyo is our base until the morning of February 20: six nights, with five full days to explore. Property details stay private.",
           "status": "Open for planning",
           "refs": []
         }
-      ]
+      ],
+      "status": "Planned"
     },
     {
       "n": 15,
       "tags": [
         "Tokyo"
       ],
-      "title": "Explore Tokyo",
+      "title": "Tokyo, your way",
       "place": "Tokyo",
+      "status": "Open for planning",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Open for planning",
+          "time": "DAY & EVENING",
+          "title": "City exploring",
           "location": "Tokyo",
-          "description": "Daily activities, meals and reservations have not yet been selected. Four-night Tokyo stay is tentative.",
-          "status": "Open for planning",
-          "refs": []
+          "description": "Leave room for neighborhoods, good food and discoveries. Specific activities and reservations remain open.",
+          "status": "Open for planning"
         }
       ]
     },
@@ -95,16 +97,16 @@
       "tags": [
         "Tokyo"
       ],
-      "title": "Explore Tokyo",
+      "title": "Tokyo, your way",
       "place": "Tokyo",
+      "status": "Open for planning",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Open for planning",
+          "time": "DAY & EVENING",
+          "title": "City exploring",
           "location": "Tokyo",
-          "description": "Daily activities, meals and reservations have not yet been selected. Four-night Tokyo stay is tentative.",
-          "status": "Open for planning",
-          "refs": []
+          "description": "Leave room for neighborhoods, good food and discoveries. Specific activities and reservations remain open.",
+          "status": "Open for planning"
         }
       ]
     },
@@ -113,503 +115,479 @@
       "tags": [
         "Tokyo"
       ],
-      "title": "Explore Tokyo",
+      "title": "Tokyo, your way",
       "place": "Tokyo",
+      "status": "Open for planning",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Open for planning",
+          "time": "DAY & EVENING",
+          "title": "City exploring",
           "location": "Tokyo",
-          "description": "Daily activities, meals and reservations have not yet been selected. Four-night Tokyo stay is tentative.",
-          "status": "Open for planning",
-          "refs": []
+          "description": "Leave room for neighborhoods, good food and discoveries. Specific activities and reservations remain open.",
+          "status": "Open for planning"
         }
       ]
     },
     {
       "n": 18,
       "tags": [
-        "Tokyo",
-        "Sapporo",
-        "Travel"
+        "Tokyo"
       ],
-      "title": "From city streets to ice lights",
-      "place": "Tokyo → CTS → Lake Shikotsu → Sapporo",
+      "title": "Tokyo, your way",
+      "place": "Tokyo",
+      "status": "Open for planning",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Check-out & airport transfer",
-          "location": "Tokyo accommodation → Haneda HND",
-          "description": "Property, checkout time and transfer remain to be selected.",
-          "status": "Open for planning",
-          "refs": []
-        },
-        {
-          "time": "10:00–11:35 AM JST",
-          "title": "Fly to Hokkaido",
-          "location": "Haneda HND → New Chitose CTS",
-          "description": "Domestic flight option under consideration; duration 1 hour 35 minutes. Not booked.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "11:35 AM JST · End TBD",
-          "title": "Arrive & prepare for winter",
-          "location": "New Chitose CTS",
-          "description": "Collect luggage and change into winter clothing.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "By approximately 12:45–1:00 PM JST",
-          "title": "Train & luggage storage",
-          "location": "CTS → JR Chitose Station",
-          "description": "Estimated timing depends on arrival, baggage and locker availability. Choose a train that stops at Chitose; about 7 minutes on the train, plus walking and waiting. Confirm sufficient lockers and backup storage.",
-          "status": "Tentative",
-          "refs": [
-            "rail",
-            "locker"
-          ]
-        },
-        {
-          "time": "Time TBD · Before shuttle boarding",
-          "title": "Lunch",
-          "location": "Chitose Station area",
-          "description": "Allow time for lunch before reaching the bus stop. Venue and exact timing remain open.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "Before 2:10 PM JST",
-          "title": "Reach the shuttle stop",
-          "location": "Chitose Station east exit · Stop 7",
-          "description": "The itinerary allows an early arrival before the 2:20 PM bus; operator requires arrival at least 10 minutes before departure.",
-          "status": "Tentative",
-          "refs": [
-            "bus"
-          ]
-        },
-        {
-          "time": "2:20–3:05 PM JST",
-          "title": "Hyoto Blue Liner · Outbound",
-          "location": "Chitose Station → Lake Shikotsu Onsen",
-          "description": "Advance reservation required; not booked. Recheck travel-date timetable and weather.",
-          "status": "Tentative",
-          "refs": [
-            "bus"
-          ]
-        },
-        {
-          "time": "3:05–6:10 PM JST",
-          "title": "Lake Shikotsu Ice Festival",
-          "location": "Lake Shikotsu",
-          "description": "Illumination from 4:30 PM per the itinerary. Leave time to walk back to the stop. Admission is separate from bus fare; admission arrangements remain open.",
-          "status": "Tentative",
-          "refs": [
-            "festival"
-          ]
-        },
-        {
-          "time": "6:20 PM JST",
-          "title": "Return shuttle check-in",
-          "location": "Lake Shikotsu Onsen shuttle stop",
-          "description": "Be at the stop 10 minutes before departure.",
-          "status": "Tentative",
-          "refs": [
-            "bus"
-          ]
-        },
-        {
-          "time": "6:30–7:15 PM JST",
-          "title": "Hyoto Blue Liner · Return",
-          "location": "Lake Shikotsu Onsen → Chitose Station",
-          "description": "Advance reservation required; not booked. The bus cannot store luggage during the festival visit.",
-          "status": "Tentative",
-          "refs": [
-            "bus"
-          ]
-        },
-        {
-          "time": "7:15–7:45 PM JST · Approx.",
-          "title": "Collect bags & board train",
-          "location": "Chitose Station",
-          "description": "Collect stored luggage and board a train to Sapporo. Exact service remains to be selected.",
-          "status": "Tentative",
-          "refs": [
-            "rail"
-          ]
-        },
-        {
-          "time": "8:00–8:15 PM JST · Approx.",
-          "title": "Arrive in Sapporo",
-          "location": "JR Sapporo Station",
-          "description": "Planning estimate including approximately 30 minutes on the train; depends on bus and rail conditions.",
-          "status": "Tentative",
-          "refs": [
-            "rail"
-          ]
-        },
-        {
-          "time": "Around 8:30 PM JST",
-          "title": "Sapporo check-in",
-          "location": "Sapporo",
-          "description": "Tentative two-night stay, February 18–20; second-night availability and price still need confirmation. Allow time to reach accommodation. Not booked. Allow about 20 minutes to drop bags and freshen up before dinner.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "Around 8:50–9 PM JST",
-          "title": "Head to dinner",
-          "location": "Susukino / Sapporo",
-          "description": "Travel from accommodation to the selected Susukino seafood izakaya. Exact route and walking or taxi time depend on the restaurant.",
-          "status": "Tentative",
-          "refs": [
-            "susukino"
-          ]
-        },
-        {
-          "time": "9–10:30 PM JST · Approx.",
-          "title": "Seafood izakaya dinner",
-          "location": "Susukino / Sapporo",
-          "description": "Share seafood dishes at a casual Japanese pub in Susukino after hotel check-in. Restaurant remains to be selected; confirm opening hours, last food orders and a table for the group. Not reserved. Timing depends on the festival transfer and hotel arrival.",
-          "status": "Tentative",
-          "refs": [
-            "susukino"
-          ]
-        },
-        {
-          "time": "After 10:30 PM JST · Optional",
-          "title": "Return or enjoy a drink",
-          "location": "Susukino / Sapporo",
-          "description": "Return to accommodation, or enjoy an optional drink if the group has energy.",
-          "status": "Tentative",
-          "refs": [
-            "susukino"
-          ]
+          "time": "DAY & EVENING",
+          "title": "City exploring",
+          "location": "Tokyo",
+          "description": "Leave room for neighborhoods, good food and discoveries. Specific activities and reservations remain open.",
+          "status": "Open for planning"
         }
       ]
     },
     {
       "n": 19,
       "tags": [
-        "Sapporo"
+        "Tokyo"
       ],
-      "title": "A full day in Sapporo",
-      "place": "Sapporo",
+      "title": "One more Tokyo night",
+      "place": "Tokyo",
+      "status": "Planned",
       "events": [
         {
-          "time": "Full day JST · Details TBD",
-          "title": "Explore Sapporo",
-          "location": "Sapporo",
-          "description": "Full day for sightseeing, food and exploring the city. Activities and reservations remain to be selected.",
-          "status": "Tentative",
-          "refs": [
-            "susukino",
-            "lights"
-          ]
+          "time": "DAYTIME",
+          "title": "Last full city day",
+          "location": "Tokyo",
+          "description": "Enjoy another day in the city before tomorrow’s mountain chapter. Leave time to pack for the morning train.",
+          "status": "Open for planning"
         },
         {
-          "time": "Evening JST · Time TBD",
-          "title": "Second night in Sapporo",
-          "location": "Sapporo",
-          "description": "Tentatively extend accommodation through February 20. Second-night room availability and price remain unconfirmed.",
-          "status": "Tentative",
-          "refs": []
+          "time": "EVENING",
+          "title": "Group night out",
+          "location": "Tokyo · Neighborhood to be decided",
+          "description": "A night out together before we head to Myoko. Dinner, drinks, venue and timing are still to be chosen.",
+          "status": "Planned"
         }
       ]
     },
     {
       "n": 20,
       "tags": [
-        "Sapporo",
-        "Jozankei",
+        "Tokyo",
+        "Myoko",
         "Travel"
       ],
-      "title": "Snowshoeing, hot springs & winter lights",
-      "place": "Sapporo → Jozankei → Hoheikyo → Jozankei",
+      "title": "From city streets to first turns",
+      "place": "Tokyo → Nagano → Myoko",
+      "status": "Planned",
       "events": [
         {
-          "time": "7:45–8:30 AM JST",
-          "title": "Breakfast & Sapporo check-out",
-          "location": "Sapporo",
-          "description": "Have breakfast and check out with luggage.",
-          "status": "Tentative",
-          "refs": []
+          "time": "8:00 AM JST",
+          "title": "Meet at Tokyo Station",
+          "location": "Tokyo Station",
+          "description": "Gather the group, get breakfast for the train and head to the platform. Exact station meeting point to follow.",
+          "status": "Planned"
         },
         {
-          "time": "Before 9:18 AM JST",
-          "title": "Reach the Kappa Liner stop",
-          "location": "Susukino",
-          "description": "Walk to the designated street boarding stop. Confirm the exact stop on the operator map and arrive early.",
-          "status": "Tentative",
-          "refs": [
-            "kappa",
-            "susukinoMap"
+          "time": "8:41–10:15 AM JST",
+          "title": "Hakutaka 555 · Shinkansen to Nagano",
+          "location": "Tokyo Station → Nagano Station",
+          "description": "Planned train: Hakutaka 555, Tokyo 8:41 a.m. → Nagano 10:15 a.m. Published timetable checked November 29, 2026; reconfirm for February 20 when reserving. Tickets and seats are not booked.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "JR East · Hakutaka 555 timetable",
+              "url": "https://timetables.jreast.co.jp/en/2612/train/035/038651.html"
+            }
           ]
         },
         {
-          "time": "9:18 AM JST → Around 10:10 AM",
-          "title": "Kappa Liner · Proposed bus",
-          "location": "Susukino → Jozankei",
-          "description": "Proposed departure from the published timetable; recheck February 20 service. Select the stop nearest the overnight hotel. Advance reservation required; not booked.",
-          "status": "Tentative",
-          "refs": [
-            "kappa"
+          "time": "10:15–11:15 AM JST · ESTIMATE",
+          "title": "Collect the rental cars",
+          "location": "Nagano Station area",
+          "description": "Plan for two winter-equipped rental cars, with three travelers and their luggage in each. Allow time to reach the branch, complete paperwork and load up. Providers, branches and actual vehicle models remain unconfirmed.",
+          "status": "To arrange"
+        },
+        {
+          "time": "NOON–12:30 PM JST · ESTIMATE",
+          "title": "Settle into base camp",
+          "location": "Myoko · Private accommodation",
+          "description": "Accommodation is booked February 19–26. Check-in is available from 3 p.m. on February 19, so we can settle in when the group arrives around noon on February 20. Arrival time remains an estimate.",
+          "status": "Booked"
+        },
+        {
+          "time": "EARLY AFTERNOON JST",
+          "title": "Collect ski equipment · Aoyama Sports",
+          "location": "Myoko · Aoyama Sports · Branch to confirm",
+          "description": "Everyone has booked skis and gear at Aoyama Sports. Settle in, have a quick lunch and get fitted. Pickup is provisionally placed here to fit the arrival-day plan; confirm the booked rental start date, pickup time and branch. Equipment categories and protection selection have not been recorded.",
+          "status": "Booked",
+          "links": [
+            {
+              "label": "Aoyama Sports · Rental information",
+              "url": "https://aoyamasports.sakura.ne.jp/aoyamasports/index_portfolio.html"
+            }
           ]
         },
         {
-          "time": "10:15–10:45 AM JST",
-          "title": "Hotel luggage drop",
-          "location": "Jozankei",
-          "description": "Leave bags before check-in. Hotel remains to be chosen; confirm morning storage and the route to the snowshoe meeting point.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "10:45–11:45 AM JST",
-          "title": "Early lunch",
-          "location": "Jozankei",
-          "description": "Restaurant to be selected; allow time to eat before the activity.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "11:45 AM–12:15 PM JST",
-          "title": "Reach the snowshoe meeting point",
-          "location": "FRILUFSLIV · Nono Terrace",
-          "description": "Meet at Noasobi Base FRILUFSLIV inside Nono Terrace. Google Maps shows about 250 m / 4 minutes from Jozankei Yunomachi; allow extra time in snow. This is the bus-stop route: the walk after dropping bags depends on the hotel. Arrive by 12:15 PM.",
-          "status": "Tentative",
-          "refs": [
-            "snowshoe",
-            "snowshoeMap"
-          ]
-        },
-        {
-          "time": "12:30–2 PM JST",
-          "title": "FRILUFSLIV guided snowshoeing",
-          "location": "Jozankei forest",
-          "description": "Published 12:30 PM session, about 90 minutes including meeting and dismissal. Includes forest exploration, bonfire and roasted marshmallows. Listed adult price: JPY 7,500; rental boots JPY 500 extra; cash only. February 20 availability and English guiding remain unconfirmed. Not booked.",
-          "status": "Tentative",
-          "refs": [
-            "snowshoe"
-          ]
-        },
-        {
-          "time": "2–2:30 PM JST",
-          "title": "Transfer to Hoheikyo",
-          "location": "Jozankei → Hoheikyo Onsen",
-          "description": "Arrange local transport in advance through the hotel or a transfer provider; this time includes pickup buffer. Do not rely on the Kappa Liner for local journeys within Jozankei.",
-          "status": "Tentative",
-          "refs": [
-            "kappa",
-            "hoheikyoMap"
-          ]
-        },
-        {
-          "time": "2:30–4:15 PM JST",
-          "title": "Hoheikyo Onsen · Daylight soak",
-          "location": "Hoheikyo Onsen",
-          "description": "Enjoy outdoor rock baths and snowy scenery while there is daylight. Includes changing and breaks. Listed adult admission: JPY 1,300; towels extra.",
-          "status": "Tentative",
-          "refs": [
-            "hoheikyo"
-          ]
-        },
-        {
-          "time": "4:15–5 PM JST",
-          "title": "Return transfer & hotel check-in",
-          "location": "Hoheikyo → Jozankei",
-          "description": "Prearrange return transport. Overnight hotel remains to be selected, prioritizing excellent bath views.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "Around 6 PM JST",
-          "title": "Ryokan dinner",
-          "location": "Jozankei",
-          "description": "Choose a stay with dinner if desired; the meal and seating time depend on the hotel plan.",
-          "status": "Tentative",
-          "refs": []
-        },
-        {
-          "time": "7:30–8:30 PM JST",
-          "title": "New Yukitouro 2027",
-          "location": "Jozankei Shrine & hot spring town",
-          "description": "Published event hours: 6–9:30 PM, last entry 9:15 PM. Runs January 20–February 28, 2027. Shrine nighttime admission is free and exclusive to overnight guests with an invitation from their accommodation; confirm the hotel provides it. Weather may affect operation.",
-          "status": "Tentative",
-          "refs": [
-            "yukitouro",
-            "yukitouroMap"
-          ]
-        },
-        {
-          "time": "After 8:30 PM JST",
-          "title": "Relax & overnight in Jozankei",
-          "location": "Jozankei",
-          "description": "Tentative one-night stay, February 20–21. Hotel and room arrangement remain open.",
-          "status": "Tentative",
-          "refs": []
+          "time": "AFTERNOON JST",
+          "title": "First turns of the trip",
+          "location": "Myoko · Resort to be chosen",
+          "description": "Ski the back half of arrival day. Start time depends on the drive and rental fitting; this is a bonus afternoon rather than a full ski day.",
+          "status": "Planned"
         }
       ]
     },
     {
       "n": 21,
       "tags": [
-        "Jozankei",
-        "Niseko",
-        "Travel"
+        "Myoko"
       ],
-      "title": "Into the mountains",
-      "place": "Jozankei → Niseko",
+      "title": "Choose your snow day",
+      "place": "Myoko base · Resort to be chosen",
+      "status": "Planned",
       "events": [
         {
-          "time": "Morning JST · Time TBD",
-          "title": "Jozankei check-out",
-          "location": "Jozankei · Property TBD",
-          "description": "Accommodation and checkout time remain open.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "DAYTIME JST",
+          "title": "Full ski day",
+          "location": "Myoko region",
+          "description": "Choose a resort around the snow, weather and the group. Prioritize fun intermediate terrain and keep the less experienced skier in mind. Lift tickets and any lessons remain to be arranged.",
+          "status": "Planned"
         },
         {
-          "time": "Morning departure JST · Arrival TBD",
-          "title": "Transfer to Niseko",
-          "location": "Jozankei → Niseko",
-          "description": "Travel to Niseko in the morning. Route, provider, exact departure and arrival remain to be selected. No direct service is assumed.",
-          "status": "Open for planning",
-          "refs": []
-        },
-        {
-          "time": "Time TBD",
-          "title": "Niseko check-in",
-          "location": "Niseko · Property TBD",
-          "description": "Start of the tentative four-night stay, February 21–24. Accommodation is not booked.",
-          "status": "Open for planning",
-          "refs": []
-        },
-        {
-          "time": "Time TBD",
-          "title": "Prepare for skiing",
-          "location": "Niseko",
-          "description": "Preparation details remain to be planned.",
-          "status": "Tentative",
-          "refs": []
+          "time": "LATE AFTERNOON & EVENING JST",
+          "title": "Soak, eat and unwind",
+          "location": "Myoko area",
+          "description": "Optional onsen, dinner and a relaxed evening at base. Venues and day-use access still need checking. Arrange a designated driver or taxi for drinks out.",
+          "status": "Optional"
         }
       ]
     },
     {
       "n": 22,
       "tags": [
-        "Niseko"
+        "Myoko"
       ],
-      "title": "Mountain days, your way",
-      "place": "Niseko",
+      "title": "Choose your snow day",
+      "place": "Myoko base · Resort to be chosen",
+      "status": "Planned",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Skiing, rest or other activities",
-          "location": "Niseko",
-          "description": "Available day; the specific activity, ski area, tickets and reservations have not been selected.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "DAYTIME JST",
+          "title": "Full ski day",
+          "location": "Myoko region",
+          "description": "Choose a resort around the snow, weather and the group. Prioritize fun intermediate terrain and keep the less experienced skier in mind. Lift tickets and any lessons remain to be arranged.",
+          "status": "Planned"
+        },
+        {
+          "time": "LATE AFTERNOON & EVENING JST",
+          "title": "Soak, eat and unwind",
+          "location": "Myoko area",
+          "description": "Optional onsen, dinner and a relaxed evening at base. Venues and day-use access still need checking. Arrange a designated driver or taxi for drinks out.",
+          "status": "Optional"
         }
       ]
     },
     {
       "n": 23,
       "tags": [
-        "Niseko"
+        "Myoko"
       ],
-      "title": "Mountain days, your way",
-      "place": "Niseko",
+      "title": "A local mountain day",
+      "place": "Myoko base · Resort to be chosen",
+      "status": "Planned",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Skiing, rest or other activities",
-          "location": "Niseko",
-          "description": "Available day; the specific activity, ski area, tickets and reservations have not been selected.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "DAYTIME JST",
+          "title": "Full ski day",
+          "location": "Myoko region",
+          "description": "Choose a resort around the snow, weather and the group. Prioritize fun intermediate terrain and keep the less experienced skier in mind. Lift tickets and any lessons remain to be arranged. February 23 is a national holiday; favor a local Myoko option and choose around conditions and expected demand.",
+          "status": "Planned"
+        },
+        {
+          "time": "LATE AFTERNOON & EVENING JST",
+          "title": "Soak, eat and unwind",
+          "location": "Myoko area",
+          "description": "Optional onsen, dinner and a relaxed evening at base. Venues and day-use access still need checking. Arrange a designated driver or taxi for drinks out.",
+          "status": "Optional"
         }
       ]
     },
     {
       "n": 24,
       "tags": [
-        "Niseko"
+        "Myoko"
       ],
-      "title": "Mountain days, your way",
-      "place": "Niseko",
+      "title": "Very important monkey business",
+      "place": "Myoko → Jigokudani · Yamanouchi",
+      "status": "Planned",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Skiing, rest or other activities",
-          "location": "Niseko",
-          "description": "Available day; the specific activity, ski area, tickets and reservations have not been selected.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "07:30–09:00 JST · ALLOWANCE",
+          "title": "Drive directly to Kanbayashi",
+          "location": "Myoko → Kanbayashi Onsen parking",
+          "description": "Take our two rental cars to the dedicated Snow Monkey Park parking at Kanbayashi Onsen. Allow roughly 90 minutes as an initial winter driving buffer; actual time depends on roads and weather. February 24 is outside the orange restriction dates on the published winter calendar, but parking is first come and availability is not guaranteed.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "Official winter approach",
+              "url": "https://en.jigokudani-yaenkoen.co.jp/access/"
+            },
+            {
+              "label": "Official restrictions and calendar",
+              "url": "https://en.jigokudani-yaenkoen.co.jp/information/launching-online-ticketing-for-snow-monkey-park/"
+            }
+          ]
+        },
+        {
+          "time": "09:00–09:15 JST · ALLOWANCE",
+          "title": "Park both cars and get ready",
+          "location": "Kanbayashi Onsen · Dedicated park parking",
+          "description": "Use the free Kanbayashi lot, not the closer mountain lot reached from Shibu. No taxi is needed if both cars can park here. Use the toilets and put on waterproof boots with good grip. Keep Shibu Yumeguri Parking plus an arranged local transfer as backup if the lot is full or restrictions change.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "Find the Kanbayashi lot",
+              "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%9E%97%E6%B8%A9%E6%B3%89%20%E5%9C%B0%E7%8D%84%E8%B0%B7%E9%87%8E%E7%8C%BF%E5%85%AC%E8%8B%91%E5%B0%82%E7%94%A8%E9%A7%90%E8%BB%8A%E5%A0%B4"
+            },
+            {
+              "label": "Parking backup and route details",
+              "url": "experiences.html#snow-monkey-drive"
+            }
+          ]
+        },
+        {
+          "time": "09:15–10:15 JST · TARGET",
+          "title": "Walk through the winter forest",
+          "location": "Kanbayashi approach → Jigokudani",
+          "description": "Allow 45–60 minutes each way as a cautious winter walking budget; the official ordinary estimate is about 30–35 minutes. Wear warm layers and gloves and take the slippery sections slowly. Driving to the lot does not remove the forest walk. The shorter road through Shibu to Jigokudani Parking remains closed December 1, 2026–March 31, 2027.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "Official trail and winter approach",
+              "url": "https://en.jigokudani-yaenkoen.co.jp/access/"
+            },
+            {
+              "label": "2026–27 mountain-road closure",
+              "url": "https://shibuonsen.net/news/2034/"
+            }
+          ]
+        },
+        {
+          "time": "10:15–11:15 JST · TARGET",
+          "title": "Very important monkey business",
+          "location": "Jigokudani Wild Snow Monkey Park",
+          "description": "Allow around an hour to observe and photograph the wild macaques. Normal winter opening is 09:00–16:00. Purchase date-specific February 24 admission online; tickets are not booked. Check the official monkey and weather update before leaving Myoko. Their presence and time in the baths are not guaranteed.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "Hours and online tickets",
+              "url": "https://en.jigokudani-yaenkoen.co.jp/webticket/"
+            },
+            {
+              "label": "Official park admission prices",
+              "url": "https://jigokudani-yaenkoen.co.jp/guide/"
+            }
+          ],
+          "price": "Adult admission: ¥880 ($5.87) online · ¥1,000 ($6.67) at the gate",
+          "priceNote": "Published tax-inclusive rates effective December 1, 2026. Buy dated admission for February 24; no tickets are booked."
+        },
+        {
+          "time": "11:15–12:15 JST · TARGET",
+          "title": "Return through the forest",
+          "location": "Jigokudani → Kanbayashi",
+          "description": "Allow up to an hour to walk back, use the toilets and get ready for lunch. Enza is by the trail entrance; Hotarutei is near the lower approach. Collect the cars for Terrace U or the onward drive. Adjust a lunch booking if the park visit or trail takes longer.",
+          "status": "Planned"
+        },
+        {
+          "time": "12:30–13:30 JST · PROPOSAL",
+          "title": "Lunch: choose our post-monkey reward",
+          "location": "Hotarutei / Enza Café / Terrace U · Shortlist",
+          "description": "My recommendation is a reserved Japanese lunch at Hotarutei. Enza Café is the easiest flexible alternative at the trail entrance; Terrace U adds burgers, curry and desserts in the Yudanaka area. Choose one, confirm February 24 opening and seating for six, and leave time for the proposed 14:00 soak. A longer course can push the bath later.",
+          "price": "Menu examples: Enza ramen ¥1,380–¥1,680 ($9.20–$11.20) · Hotarutei sushi lunch ¥3,500 ($23.33)",
+          "priceNote": "Per person, food examples only. Drinks and extras cost more. Lunch is additional to the park-and-onsen admission budget. No table is booked.",
+          "status": "Proposed",
+          "links": [
+            {
+              "label": "Compare the three lunch stops",
+              "url": "experiences.html#monkey-day-lunch"
+            },
+            {
+              "label": "Hotarutei · Menu and reservations",
+              "url": "https://hotarutei.com/en/restaurant/"
+            },
+            {
+              "label": "Enza Café · Official menu",
+              "url": "https://enzacafe.com/en/dish/"
+            }
+          ]
+        },
+        {
+          "time": "13:30–14:00 JST · ALLOWANCE",
+          "title": "Drive to the afternoon soak",
+          "location": "Shibu / Yudanaka → Yomase",
+          "description": "Allow about 30 minutes for the local drive and parking as an initial planning allowance. Tomi-no-Yu’s listed weekday opening is 14:00, so the bath follows lunch. Confirm February 24 operation and admission directly before relying on this stop.",
+          "status": "Proposed",
+          "links": [
+            {
+              "label": "Tomi-no-Yu opening-hours listing",
+              "url": "https://ekitoma.e-ticket.shopping.jreast.co.jp/ekitoma/spot/detail?code=0000001112"
+            }
+          ]
+        },
+        {
+          "time": "14:00–15:00 JST · PROPOSAL",
+          "title": "Our turn: an outdoor soak with a view",
+          "location": "Tomi-no-Yu · Yomase above Yudanaka",
+          "description": "Our leading bath candidate overlooks the valley toward the surrounding mountains. Aim for about an hour in daylight, subject to confirming winter operation and admission. The operator website was unavailable during research. Venue not booked; Hotel Taiko and Akakura Kanko Hotel remain scenic Myoko alternatives.",
+          "status": "Proposed",
+          "links": [
+            {
+              "label": "Views and location · Official Nagano tourism",
+              "url": "https://db.go-nagano.net/themelist/detail/id%3D6646"
+            },
+            {
+              "label": "Compare the outdoor baths",
+              "url": "experiences.html#scenic-soaks"
+            },
+            {
+              "label": "Winter admission and towel prices · Rurubu",
+              "url": "https://rurubu.jp/andmore/spot/80020475"
+            }
+          ],
+          "price": "Budget ¥1,000 ($6.67) per adult · Winter estimate",
+          "priceNote": "Rurubu lists this winter admission rate. Confirm the February rate directly; towels are extra. Venue remains proposed."
+        },
+        {
+          "time": "AROUND 16:30 JST · TARGET",
+          "title": "Back to Myoko, dinner and a quiet night",
+          "location": "Myoko",
+          "description": "Allow about 90 minutes for the return as a provisional winter buffer. Head back after the daylight soak, with dinner and a relaxed night before the final ski day. Adjust timing for weather and road conditions.",
+          "status": "Planned"
+        },
+        {
+          "time": "BEFORE THE DAY",
+          "title": "Confirm access, admission and the bath",
+          "location": "Planning checklist",
+          "description": "Recheck the February 24 parking calendar and roads, purchase dated admission, confirm Tomi-no-Yu’s weekday opening and winter rate, and choose lunch. Save the backup parking and taxi details in case Kanbayashi is full. Nothing in this outing is a confirmed activity reservation.",
+          "status": "To arrange",
+          "links": [
+            {
+              "label": "Official restrictions and calendar",
+              "url": "https://en.jigokudani-yaenkoen.co.jp/information/launching-online-ticketing-for-snow-monkey-park/"
+            },
+            {
+              "label": "Driving and parking guide",
+              "url": "experiences.html#snow-monkey-drive"
+            }
+          ]
         }
       ]
     },
     {
       "n": 25,
       "tags": [
-        "Niseko",
-        "Tokyo",
-        "Travel"
+        "Myoko"
       ],
-      "title": "Back to Tokyo",
-      "place": "Niseko → CTS → Tokyo / Haneda area",
+      "title": "One last mountain day",
+      "place": "Myoko base · Resort to be chosen",
+      "status": "Planned",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Niseko check-out",
-          "location": "Niseko · Property TBD",
-          "description": "Property and checkout time remain open.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "DAYTIME JST",
+          "title": "Full ski day",
+          "location": "Myoko region",
+          "description": "Choose a resort around the snow, weather and the group. Prioritize fun intermediate terrain and keep the less experienced skier in mind. Lift tickets and any lessons remain to be arranged.",
+          "status": "Planned"
         },
         {
-          "time": "Time TBD",
-          "title": "Airport transfer",
-          "location": "Niseko → New Chitose CTS",
-          "description": "Operator and departure time remain to be selected.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "AFTER SKIING JST",
+          "title": "Return Aoyama ski rentals and pack",
+          "location": "Myoko · Aoyama Sports · Return branch to confirm",
+          "description": "Return everyone's Aoyama rental equipment on February 25 after we finish skiing. Confirm the exact return deadline and branch with the shop. Pack that evening so the airport morning does not depend on a ski shop opening.",
+          "status": "Planned"
         },
         {
-          "time": "Time TBD",
-          "title": "Return flight to Tokyo",
-          "location": "New Chitose CTS → Tokyo · Airport TBD",
-          "description": "Return to Tokyo ahead of the international journey home. Flight remains to be selected.",
-          "status": "Open for planning",
-          "refs": []
-        },
-        {
-          "time": "Time TBD",
-          "title": "Transfer & final-night check-in",
-          "location": "Tokyo arrival airport → Haneda-area hotel",
-          "description": "Tentative overnight near Haneda ahead of the international departure. Hotel and transfer remain open.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "LATE AFTERNOON & EVENING JST",
+          "title": "Soak, eat and unwind",
+          "location": "Myoko area",
+          "description": "Optional onsen, dinner and a relaxed evening at base. Venues and day-use access still need checking. Arrange a designated driver or taxi for drinks out.",
+          "status": "Optional"
         }
       ]
     },
     {
       "n": 26,
       "tags": [
+        "Myoko",
         "Tokyo",
         "Travel"
       ],
       "title": "Homeward bound",
-      "place": "Tokyo → Detroit → Atlanta",
+      "place": "Myoko → Nagano → Tokyo → Hamamatsucho → Haneda → Detroit → Atlanta",
+      "status": "Planned",
       "events": [
         {
-          "time": "Time TBD",
-          "title": "Check-out & airport transfer",
-          "location": "Tokyo area",
-          "description": "Accommodation and ground transfer arrangements remain open.",
-          "status": "Open for planning",
-          "refs": []
+          "time": "8:00 AM JST · PLANNED",
+          "title": "Leave Myoko",
+          "location": "Myoko → Nagano Station area",
+          "description": "Depart the house at 8 a.m., ahead of the 10 a.m. checkout deadline. Allow until about 9:30 a.m. for the winter drive and refueling near the rental branch. This 90-minute allowance is a planning buffer, not a guaranteed drive time. Reassess departure if heavy snow is forecast.",
+          "status": "Planned"
+        },
+        {
+          "time": "9:30–10:15 AM JST · ALLOWANCE",
+          "title": "Return both rental cars",
+          "location": "Nagano Station area · Branches to confirm",
+          "description": "Allow 45 minutes to unload and return the two cars. Prefer the same return branch or branches within walking distance of Nagano Station. Exact branch hours, return appointments and fuel requirements remain to be confirmed.",
+          "status": "To arrange"
+        },
+        {
+          "time": "10:15–10:40 AM JST · BUFFER",
+          "title": "Walk to the station and find the platform",
+          "location": "Nagano Station",
+          "description": "Use this time for the walk from the rental branch, tickets, restrooms and locating the Shinkansen platform. Be ready before the 10:46 departure.",
+          "status": "Planned"
+        },
+        {
+          "time": "10:46 AM–12:20 PM JST",
+          "title": "Hakutaka 558 · Nagano to Tokyo",
+          "location": "Nagano Station → Tokyo Station",
+          "description": "Primary planning train: Hakutaka 558, departing Nagano at 10:46 a.m. and arriving Tokyo at 12:20 p.m. Published timetable checked November 29, 2026. Reconfirm the February 26 service and reserve seats; tickets are not booked. Backup candidate: Kagayaki 508, Nagano 11:12 a.m. → Tokyo 12:36 p.m.; it is all-reserved-seat and availability must be checked.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "JR East · Hakutaka 558 timetable",
+              "url": "https://timetables.jreast.co.jp/en/2612/train/035/038941.html"
+            },
+            {
+              "label": "JR East · Backup Kagayaki 508 timetable",
+              "url": "https://timetables.jreast.co.jp/en/2612/train/095/098591.html"
+            }
+          ]
+        },
+        {
+          "time": "12:20–1:30 PM JST · ALLOWANCE",
+          "title": "Tokyo → Hamamatsucho → Haneda",
+          "location": "JR Yamanote Line → Tokyo Monorail",
+          "description": "At Tokyo, take the JR Yamanote Line toward Shinagawa to Hamamatsucho. Transfer to the airport-bound Tokyo Monorail. Haneda Express takes 13 minutes from Hamamatsucho to Terminal 3; allow 55–70 minutes overall from Tokyo for station walks, waiting, the two rides and reaching the departure area. Terminal 3 is the planning assumption; confirm the flight terminal.",
+          "status": "Planned",
+          "links": [
+            {
+              "label": "Tokyo Monorail · Airport travel times",
+              "url": "https://www.tokyo-monorail.co.jp/english/support/faq.html"
+            },
+            {
+              "label": "Haneda · Station and terminal access",
+              "url": "https://www.tokyo-haneda.com/en/access/train/index.html"
+            }
+          ]
+        },
+        {
+          "time": "1:15–1:30 PM JST · TARGET",
+          "title": "Arrive at Haneda by 2 p.m. or earlier",
+          "location": "Haneda Airport · Departures",
+          "description": "Aim to reach the departure terminal around 1:15–1:30 p.m.; the group’s latest target is 2 p.m. The booked international flight departs at 5:35 p.m. These ground timings are estimates, not a guarantee against weather or disruption.",
+          "status": "Planned"
         },
         {
           "time": "5:35 PM JST → 3:33 PM EST",
@@ -658,24 +636,6 @@
       "Detroit → Tokyo Haneda · Arrives next day"
     ],
     [
-      "Domestic flight option",
-      "HND",
-      "CTS",
-      "Feb 18 · 10:00 AM JST",
-      "Feb 18 · 11:35 AM JST",
-      "Tentative",
-      "Tokyo Haneda → New Chitose · Not booked"
-    ],
-    [
-      "Return flight · TBD",
-      "CTS",
-      "TBD",
-      "Feb 25 · Time TBD",
-      "Feb 25 · Time TBD",
-      "Open for planning",
-      "New Chitose → Tokyo · Flight remains to be selected"
-    ],
-    [
       "Flight to Detroit",
       "HND",
       "DTW",
@@ -693,5 +653,339 @@
       "Booked",
       "Detroit → Atlanta"
     ]
-  ]
+  ],
+  "week": [
+    {
+      "n": 20,
+      "kind": "GO + SKI",
+      "note": "Travel, settle in, first turns"
+    },
+    {
+      "n": 21,
+      "kind": "SKI",
+      "note": "Full mountain day"
+    },
+    {
+      "n": 22,
+      "kind": "SKI",
+      "note": "Full mountain day"
+    },
+    {
+      "n": 23,
+      "kind": "SKI",
+      "note": "Full mountain day · National holiday"
+    },
+    {
+      "n": 24,
+      "kind": "REST",
+      "note": "Jigokudani snow monkey day"
+    },
+    {
+      "n": 25,
+      "kind": "SKI",
+      "note": "One last full ski day"
+    },
+    {
+      "n": 26,
+      "kind": "HOME",
+      "note": "Nagano, Haneda, home"
+    }
+  ],
+  "returnPlan": {
+    "date": "2027-02-26",
+    "status": "Planned · Ground transport not booked",
+    "departureMyoko": "08:00 JST",
+    "airportTarget": "13:15–13:30 JST",
+    "airportLatestTarget": "14:00 JST",
+    "cars": 2,
+    "primaryTrain": {
+      "name": "Hakutaka 558",
+      "from": "Nagano",
+      "to": "Tokyo",
+      "departure": "10:46",
+      "arrival": "12:20",
+      "source": "https://timetables.jreast.co.jp/en/2612/train/035/038941.html"
+    },
+    "backupTrain": {
+      "name": "Kagayaki 508",
+      "from": "Nagano",
+      "to": "Tokyo",
+      "departure": "11:12",
+      "arrival": "12:36",
+      "source": "https://timetables.jreast.co.jp/en/2612/train/095/098591.html",
+      "note": "Backup candidate only; all seats reserved and availability must be checked. Aim to reach Haneda around 13:30–13:50 if transfers run normally. Not a guaranteed replacement."
+    },
+    "checked": "2026-11-29"
+  },
+  "restDayPlan": {
+    "date": "2027-02-24",
+    "activity": "Jigokudani Wild Snow Monkey Park",
+    "status": "Planned outing · Admission and onsen not booked",
+    "holiday": false,
+    "departureTarget": "07:30 JST",
+    "returnTarget": "Around 16:30 JST",
+    "timingNote": "Provisional winter allowances. Tomi-no-Yu is planned after its listed 14:00 weekday opening, subject to confirmation.",
+    "optionalOnsen": "Tomi-no-Yu proposed for the scenic soak; Kaede-no-Yu remains a simpler fallback",
+    "openItems": [
+      "Recheck February 24 parking and winter roads",
+      "Purchase February 24 admission",
+      "Confirm Tomi-no-Yu Wednesday opening and winter admission",
+      "Choose a lunch venue, confirm February 24 opening and reserve six seats if needed",
+      "Keep Shibu parking and local taxi details as backup"
+    ],
+    "sources": {
+      "parking": "https://shibuonsen.net/en/access/",
+      "calendar": "https://en.jigokudani-yaenkoen.co.jp/information/launching-online-ticketing-for-snow-monkey-park/",
+      "poster": "https://en.jigokudani-yaenkoen.co.jp/wp-content/uploads/sites/2/2026/08/6f55039528e48b6a20a49af66338193f-835x1180.png",
+      "closure": "https://shibuonsen.net/news/2034/",
+      "access": "https://en.jigokudani-yaenkoen.co.jp/access/",
+      "tickets": "https://en.jigokudani-yaenkoen.co.jp/webticket/",
+      "taxi": "https://www.nagadenbus.co.jp/nagaden-higher/post-8.php",
+      "tomi": "https://db.go-nagano.net/themelist/detail/id%3D6646",
+      "tomiHours": "https://ekitoma.e-ticket.shopping.jreast.co.jp/ekitoma/spot/detail?code=0000001112",
+      "tomiWinter": "https://rurubu.jp/andmore/spot/80020475",
+      "taiko": "https://h-taiko.net/spa.html",
+      "taikoClosure": "https://h-taiko.net/news/1211251282022",
+      "kanko": "https://www.akr-hotel.com/blog/higaeri/postid_619/",
+      "kankoBath": "https://www.akr-hotel.com/bath/",
+      "alpen": "https://alpenblick-resort.com/spa",
+      "alpenPrice": "https://alpenblick-resort.com/daytriponsen/spa-price-26",
+      "kaede": "https://www.info-yamanouchi.net/about/kaede/",
+      "maguse": "https://www.maguse-onsen.com/",
+      "tsubame": "https://niigata-kankou.or.jp/spot/detail_11635.html"
+    },
+    "checked": "2026-11-29",
+    "transport": "Drive two rental cars directly to Kanbayashi Onsen park parking; local transfers only if needed as backup",
+    "parking": {
+      "name": "Kanbayashi Onsen · Dedicated Snow Monkey Park parking",
+      "mapQuery": "上林温泉 地獄谷野猿公苑専用駐車場",
+      "ordinaryCarJPY": 0,
+      "source": "https://en.jigokudani-yaenkoen.co.jp/access/",
+      "status": "Primary plan · First come; spaces not reserved"
+    },
+    "restrictedDateNote": "February 24 is yellow / crowded rather than orange / parking restricted on the published 2026–27 calendar. Check for changes; two spaces are not guaranteed. The closer Shibu-side mountain lot remains closed throughout winter.",
+    "backupParking": {
+      "name": "Shibu Onsen Yumeguri Parking",
+      "mapQuery": "渋温泉湯めぐりパーキング 長野県下高井郡山ノ内町平穏1140-4",
+      "hours": "24-hour access",
+      "capacityPublished": "100 ordinary cars; actual winter availability not confirmed",
+      "ordinaryCarHourlyJPY": 300,
+      "ordinaryCarMaximum24hJPY": 1000,
+      "source": "https://shibuonsen.net/en/access/",
+      "status": "Backup only · Public paid parking plus a local transfer to arrange"
+    },
+    "decisionUpdated": "2026-11-30",
+    "costs": {
+      "currency": "JPY",
+      "usdPlanningRateJPYPerUSD": 150,
+      "park": {
+        "adultOnlineJPY": 880,
+        "adultGateJPY": 1000,
+        "taxIncluded": true,
+        "effectiveFrom": "2026-12-01",
+        "source": "https://jigokudani-yaenkoen.co.jp/guide/",
+        "status": "Published rate · Tickets not booked"
+      },
+      "onsen": {
+        "venue": "Tomi-no-Yu",
+        "adultWinterJPY": 1000,
+        "source": "https://rurubu.jp/andmore/spot/80020475",
+        "status": "Winter guide estimate · Confirm directly"
+      },
+      "combinedPerAdultOnlineJPY": 1880,
+      "combinedSixAdultsOnlineJPY": 11280,
+      "excludes": [
+        "Meals",
+        "Fuel and tolls",
+        "Towels",
+        "Any paid backup parking or local transfer"
+      ],
+      "checked": "2026-11-30"
+    }
+  },
+  "onsenOptions": [
+    {
+      "id": "tomi",
+      "name": "Tomi-no-Yu",
+      "area": "Yomase · Near the monkey-day route",
+      "role": "Leading February 24 candidate",
+      "view": "Open valley and distant mountain panorama; strongest nearby match for a view from the water.",
+      "access": "Day-use outdoor bath. JR lists weekdays 14:00–22:00 and weekends / holidays 11:00–22:00. Date-specific operation needs confirmation.",
+      "price": "Winter guide estimate ¥1,000 ($6.67) per adult. Operator rate not confirmed; do not use the cheaper summer fare.",
+      "note": "Operator website unavailable during research. Winter guide says private baths close January–March; plan around the shared gender-separated baths.",
+      "sources": [
+        {
+          "label": "Official Nagano tourism",
+          "url": "https://db.go-nagano.net/themelist/detail/id%3D6646"
+        },
+        {
+          "label": "JR opening-hours listing",
+          "url": "https://ekitoma.e-ticket.shopping.jreast.co.jp/ekitoma/spot/detail?code=0000001112"
+        },
+        {
+          "label": "Winter rate and bath limits · Rurubu",
+          "url": "https://rurubu.jp/andmore/spot/80020475"
+        }
+      ]
+    },
+    {
+      "id": "taiko",
+      "name": "Hotel Taiko",
+      "area": "Akakura Onsen · Myoko",
+      "role": "Best practical Myoko view candidate",
+      "view": "Outdoor baths with mountain scenery: a strong choice for a daylight soak before dinner in Akakura.",
+      "access": "Published day-use hours normally 14:00–21:00, sometimes shortened to 18:00. Contact the hotel before visiting.",
+      "price": "Published adult admission ¥1,200 ($8.00), including a bath towel.",
+      "note": "The hotel announces day-use closure April 1–December 11, 2026. February 2027 is outside that notice, but reopening and date-specific admission still need confirmation. Private outdoor bath closed in winter.",
+      "sources": [
+        {
+          "label": "Hotel baths, admission and hours",
+          "url": "https://h-taiko.net/spa.html"
+        },
+        {
+          "label": "Maintenance notice",
+          "url": "https://h-taiko.net/news/1211251282022"
+        }
+      ]
+    },
+    {
+      "id": "kanko",
+      "name": "Akakura Kanko Hotel",
+      "area": "Above Akakura · Myoko",
+      "role": "The scenic splurge",
+      "view": "Elevated, unobstructed outlook from the outdoor bath; my strongest luxury candidate for the memorable mountain-view soak.",
+      "access": "A reserved lunch-and-bath or spa-and-bath package is required. Bath-only day entry is not offered. Package availability for our dates is unconfirmed.",
+      "price": "Published lunch-and-bath packages: ¥6,100 ($40.67) or ¥8,300 ($55.33) per person, including stated taxes and service.",
+      "note": "Lunch last order is 13:00. Plan a separate lunch-and-soak outing rather than attaching it after the monkey morning. The private family bath has no view.",
+      "sources": [
+        {
+          "label": "Views and day-use restrictions",
+          "url": "https://www.akr-hotel.com/bath/"
+        },
+        {
+          "label": "Lunch-and-bath packages",
+          "url": "https://www.akr-hotel.com/blog/higaeri/postid_619/"
+        }
+      ]
+    },
+    {
+      "id": "alpen",
+      "name": "Alpen Blick Spa",
+      "area": "Ikenotaira · Myoko",
+      "role": "Easy outdoor-bath fallback",
+      "view": "A rustic outdoor bath with dark, mineral-rich water. Choose it for the soak; a sweeping panorama is not established by the source.",
+      "access": "Published snow-season hours 07:00–22:30; last admission 22:00. Winter schedule lists no regular closed day.",
+      "price": "Announced 2026–27 winter adult admission ¥900 ($6.00); towel rental extra.",
+      "note": "Use the standalone Spa, whose hours differ from Hotel Alpen Blick’s baths. Recheck operations before visiting.",
+      "sources": [
+        {
+          "label": "Spa facilities and winter hours",
+          "url": "https://alpenblick-resort.com/spa"
+        },
+        {
+          "label": "Winter price revision",
+          "url": "https://alpenblick-resort.com/daytriponsen/spa-price-26"
+        }
+      ]
+    }
+  ],
+  "lunchPlan": {
+    "date": "2027-02-24",
+    "timeTarget": "12:30–13:30 JST",
+    "status": "Shortlist only · No restaurant selected or reserved",
+    "recommendation": "Hotarutei for a traditional Japanese meal; Enza for flexibility; Terrace U as a casual alternative",
+    "currencyAssumption": "¥150 = $1",
+    "checked": "2026-11-30",
+    "dateAvailability": "Published hours checked; February 24 opening, table availability and any menu changes require confirmation.",
+    "options": [
+      {
+        "id": "hotarutei",
+        "name": "Hotarutei · 穂垂亭",
+        "tag": "MY PICK FOR A MEMORABLE JAPANESE LUNCH",
+        "area": "Kanbayashi · Near the lower trail approach",
+        "why": "A renovated farmhouse, traditional timber interiors and a Japanese lunch built around local ingredients. My first choice if the group wants lunch to feel like part of the outing.",
+        "food": "Reserved wagyu nigiri or fish nigiri lunch; the A lunch course adds several small dishes. Ask about dietary alternatives when booking.",
+        "price": "Published sushi lunches ¥3,500 ($23.33) per person; A lunch course ¥5,500 ($36.67), tax included. These are menu examples, not a February quote.",
+        "hours": "Published lunch 11:30–14:00. The Japanese FAQ says December–April lunch is reservation-only; confirm Wednesday, February 24 for six.",
+        "fit": "Aim for 12:30–13:30 and ask whether the chosen meal can finish in that window. A longer course means moving the proposed soak later. Tell the restaurant we have two cars and confirm lunch parking.",
+        "booking": "Reserve in advance. Do not rely on the advertised ¥2,800 ($18.67) walk-in set for this winter visit; the seasonal FAQ takes priority.",
+        "phone": "0269-38-0741",
+        "map": "穂垂亭 長野県下高井郡山ノ内町平穏1398-1",
+        "sources": [
+          {
+            "label": "Official restaurant menu",
+            "url": "https://hotarutei.com/en/restaurant/"
+          },
+          {
+            "label": "Winter reservation rule · Japanese FAQ",
+            "url": "https://hotarutei.com/faq/"
+          },
+          {
+            "label": "Access and two-car parking",
+            "url": "https://hotarutei.com/en/access/"
+          }
+        ]
+      },
+      {
+        "id": "enza",
+        "name": "Enza Café · 猿座カフェ",
+        "tag": "THE EASIEST STOP AFTER THE FOREST WALK",
+        "area": "At the Snow Monkey Park trail entrance",
+        "why": "Warm up without another drive. The convenient choice if the walk runs long, the weather is rough, or everyone wants a relaxed, flexible lunch.",
+        "food": "Chicken-broth ramen, Zenkoji-miso chicken ramen, pizza and wraps; apple pie and hot drinks afterward. Use the regular menu rather than summer/autumn-only lunch plates.",
+        "price": "Chicken ramen ¥1,380 ($9.20); miso ramen ¥1,680 ($11.20); apple pie ¥980 ($6.53). Drinks and sides extra; reconfirm the winter menu.",
+        "hours": "The Snow Monkey Resorts listing gives daily winter hours 08:30–18:00, December–March. The café’s own contact hours are 09:30–17:00; confirm actual February 24 service.",
+        "fit": "Walk in after returning from the monkeys, around 12:15–12:30. A simple meal here leaves the most margin before the 14:00 onsen opening.",
+        "booking": "The café publishes a reservations phone line. Check seating for six; nothing is reserved and winter queues are possible.",
+        "phone": "0269-38-1736",
+        "map": "ENZA Cafe 長野県下高井郡山ノ内町平穏1421-1",
+        "sources": [
+          {
+            "label": "Official menu and prices",
+            "url": "https://enzacafe.com/en/dish/"
+          },
+          {
+            "label": "Official location and contact",
+            "url": "https://enzacafe.com/en/"
+          },
+          {
+            "label": "Daily winter hours · Snow Monkey Resorts",
+            "url": "https://www.snowmonkeyresorts.com/eats/enzacafe/"
+          }
+        ]
+      },
+      {
+        "id": "terrace-u",
+        "name": "Beer & Café Terrace U",
+        "tag": "THE CASUAL GROUP OPTION",
+        "area": "Yudanaka Brewery Complex U · Yudanaka area",
+        "why": "A change of scene after the forest: local beef burgers, curry and chocolate desserts in a modern café. My casual alternative to the more traditional Hotarutei lunch.",
+        "food": "Shinshu beef burgers, spiced curry and Shinshu salmon fish and chips are on the official food menu. Seasonal specials may change by February.",
+        "price": "Current dish prices could not be verified from the live menu. Check the official detailed menu or ask when reserving; no price estimate is presented as a quote.",
+        "hours": "The November 29 notice changes hours from December 1, 2026 to 11:00–19:00, with food last orders at 17:00. Closed days vary by calendar; February 24 opening is not confirmed.",
+        "fit": "Drive here after collecting the cars, aim for lunch around 12:30 and leave by 13:30 for the proposed soak. This is a planning window, not a verified drive-time estimate.",
+        "booking": "The official FAQ accepts café seat reservations by phone. On-site parking is advertised; confirm both cars with the booking. Drivers should save beer purchases for later.",
+        "phone": "0269-33-4511",
+        "map": "YUDANAKA BREWERY COMPLEX U 長野県下高井郡山ノ内町佐野2578-1",
+        "sources": [
+          {
+            "label": "Official food menu",
+            "url": "https://yudanaka-u.jp/en/eat/"
+          },
+          {
+            "label": "Detailed live menu",
+            "url": "https://yudanaka-u.jp/en/news/2026/04/23/complex-u-1557/"
+          },
+          {
+            "label": "New hours effective December 1",
+            "url": "https://yudanaka-u.jp/news/2026/11/29/complex-u-1785/"
+          },
+          {
+            "label": "Reservations and parking FAQ",
+            "url": "https://yudanaka-u.jp/en/faq/"
+          }
+        ]
+      }
+    ]
+  }
 }

@@ -35,7 +35,7 @@ function selectMountain(key,writeHistory=false){
 }
 if($('mountain-profile')){
  $('mountain-profile').innerHTML='<p>Loading the mountain guide…</p>';
- fetch('mountain-guide.json').then(response=>{if(!response.ok)throw Error();return response.json();}).then(guide=>{
+ fetch('mountain-guide.json?v=20261130-8').then(response=>{if(!response.ok)throw Error();return response.json();}).then(guide=>{
   mountains=guide.mountains;
   const fromHash=()=>selectMountain(mountains[location.hash.slice(1)]?location.hash.slice(1):'akakura');
   fromHash();
@@ -59,7 +59,7 @@ function showJourney(key,writeHistory=false){
 }
 if(document.querySelector('[data-journey]')){showJourney(location.hash.slice(1));document.querySelectorAll('[data-journey]').forEach(b=>b.addEventListener('click',()=>showJourney(b.dataset.journey,true)));window.addEventListener('popstate',()=>showJourney(location.hash.slice(1)));window.addEventListener('hashchange',()=>showJourney(location.hash.slice(1)));}
 
-if($('date-list')||$('month-grid')||$('flight-list'))fetch('public-itinerary.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(({days,flights})=>{
+if($('date-list')||$('month-grid')||$('flight-list'))fetch('public-itinerary.json?v=20261130-8').then(r=>{if(!r.ok)throw Error();return r.json();}).then(({days,flights})=>{
  if($('date-list')){
   let selected=20,filter='All';
   const visible=()=>days.filter(day=>filter==='All'||day.tags.includes(filter));

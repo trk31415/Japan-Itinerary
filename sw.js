@@ -1,7 +1,7 @@
 'use strict';
 
 // Bump this build label when publishing changes to the trip guide.
-const BUILD='2026-11-30.offline.7';
+const BUILD='2026-11-30.offline.8';
 const BASE=new URL(self.registration.scope);
 const PREFIX=`tokyo-myoko-${encodeURIComponent(BASE.pathname)}-`;
 const STATE_CACHE=`${PREFIX}state`;
@@ -34,7 +34,9 @@ async function fetchTimed(url,timeout=15000){
  const controller=new AbortController();
  const timer=setTimeout(()=>controller.abort(),timeout);
  try{
-  const response=await fetch(url,{cache:'no-store',signal:controller.signal});
+  const downloadURL=new URL(url);
+  if(downloadURL.origin===BASE.origin)downloadURL.searchParams.set('v',BUILD);
+  const response=await fetch(downloadURL.href,{cache:'no-store',signal:controller.signal});
   if(!response.ok)throw new Error(`Download failed: ${new URL(url).pathname}`);
   return response;
  }finally{clearTimeout(timer);}

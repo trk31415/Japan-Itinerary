@@ -1,12 +1,12 @@
 'use strict';
 
 // Bump this build label when publishing changes to the trip guide.
-const BUILD='2026-11-30.offline.9';
+const BUILD='2026-11-30.offline.10';
 const BASE=new URL(self.registration.scope);
 const PREFIX=`tokyo-myoko-${encodeURIComponent(BASE.pathname)}-`;
 const STATE_CACHE=`${PREFIX}state`;
 const STATE_URL=new URL('__offline_state__',BASE).href;
-const FILES=['./','index.html','itinerary.html','mountains.html','travel.html','calendar.html','experiences.html','style.css','app.js','offline.css','offline.js','public-itinerary.json','mountain-guide.json','assets/myoko-two-cars.jpg','assets/tokyo-evening.jpg'];
+const FILES=['./','index.html','itinerary.html','mountains.html','travel.html','calendar.html','experiences.html','style.css','home.css','home-poster.js','app.js','offline.css','offline.js','public-itinerary.json','mountain-guide.json','assets/myoko-two-cars.jpg','assets/tokyo-evening.jpg','assets/myoko-iphone-wallpaper.jpg'];
 const CORE=FILES.map(file=>new URL(file,BASE).href);
 const FONT_CSS='https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap';
 let saving=null;

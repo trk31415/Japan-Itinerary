@@ -12,14 +12,6 @@ menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuButton.getAttribute('aria-expanded')==='true'){closeMenu();menuButton.focus();}});
 $('print-calendar')?.addEventListener('click',()=>window.print());
 
-document.querySelectorAll('[data-scene]').forEach(button=>button.addEventListener('click',()=>{
- const city=button.dataset.scene==='city';
- document.querySelectorAll('[data-scene]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
- document.querySelectorAll('[data-scene-image]').forEach(img=>img.classList.toggle('active',img.dataset.sceneImage===button.dataset.scene));
- $('scene-description').innerHTML=city?'Neighborhood wandering.<br>One more very good meal.':'Mountain days. Hot springs.<br>And a house to come home to.';
- $('scene-caption').textContent=city?'TOKYO · FEBRUARY 14–20':'MYOKO · FEBRUARY 20–26';
-}));
-
 let mountains={};
 const guideLinks=links=>`<div class="guide-sources">${links.map(link=>`<a href="${esc(link.url)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>`;
 function selectMountain(key,writeHistory=false){

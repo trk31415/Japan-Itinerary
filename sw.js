@@ -1,7 +1,7 @@
 'use strict';
 
 // Bump this build label when publishing changes to the trip guide.
-const BUILD='2026-11-30.offline.8';
+const BUILD='2026-11-30.offline.9';
 const BASE=new URL(self.registration.scope);
 const PREFIX=`tokyo-myoko-${encodeURIComponent(BASE.pathname)}-`;
 const STATE_CACHE=`${PREFIX}state`;

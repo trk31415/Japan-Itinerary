@@ -10,6 +10,8 @@
   const city=active.dataset.sceneImage==='city';
   const file=active.getAttribute('src');
   imageLink.href=file;fullLink.href=file;saveLink.href=file;
+  imageLink.style.aspectRatio=`${active.getAttribute('width')} / ${active.getAttribute('height')}`;
+  fullLink.textContent=city?'View full image':'Open poster to zoom';
   imageLink.setAttribute('aria-label',city?'Open the full Tokyo illustration':'Open the full Myoko poster');
   saveLink.download=city?'Tokyo-evening-2027.jpg':'Tokyo-to-Myoko-poster-2027.jpg';
   saveLink.textContent=city?'Save image':'Save poster';
